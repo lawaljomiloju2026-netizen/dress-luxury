@@ -1,0 +1,18 @@
+{
+  "businessName": "Melvin Textiles and Clothing Enterprises",
+  "tagline": "Style That Defines You.",
+  "phone": "+234 (0) 803 123 4567",
+  "whatsappNumber": "2348031234567",
+  "whatsappDisplay": "+234 (0) 803 123 4567",
+  "email": "enquiries@melvintextiles.com",
+  "address": "Plot 24, Victoria Crest Promenade, Victoria Island",
+  "city": "Lagos",
+  "country": "Nigeria",
+  "openingHours": "Monday – Saturday: 9:00 AM – 6:30 PM (WAT)",
+  "socialLinks": {
+    "instagram": "https://instagram.com/melvintextiles",
+    "facebook": "https://facebook.com/melvintextiles",
+    "tiktok": "https://tiktok.com/@melvintextiles",
+    "linkedin": "https://linkedin.com/company/melvintextiles"
+  }
+}

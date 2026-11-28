@@ -1,0 +1,46 @@
+[
+  {
+    "id": "MTC-8390",
+    "fullName": "David Adeleke",
+    "email": "david@example.com",
+    "phone": "+2348029990011",
+    "category": "Traditional and Native Wear",
+    "enquiryType": "Custom Clothing",
+    "preferredContact": "WhatsApp",
+    "subject": "Bespoke Agbada for Wedding",
+    "message": "I am looking for a custom embroidered royal blue Agbada.",
+    "status": "new",
+    "createdAt": "2026-10-24T11:23:59.476Z"
+  },
+  {
+    "id": "MTC-9041",
+    "fullName": "Adeola Johnson",
+    "email": "adeola.j@example.com",
+    "phone": "+234 802 888 1234",
+    "category": "Traditional and Native Wear",
+    "enquiryType": "Custom Clothing",
+    "preferredContact": "WhatsApp",
+    "quantity": "2 sets",
+    "budgetRange": "₦150,000 - ₦300,000",
+    "subject": "Agbada and Senator set for December wedding",
+    "message": "Good day, I need a bespoke royal blue Agbada and matching white Senator outfit for my brother’s upcoming wedding. Please advise on fabric options and scheduling a measurement appointment.",
+    "status": "new",
+    "createdAt": "2026-10-24T07:23:52.564Z"
+  },
+  {
+    "id": "MTC-8712",
+    "fullName": "Folashade Alabi",
+    "email": "f.alabi@enterprise-holdings.ng",
+    "phone": "+234 815 555 9012",
+    "category": "Corporate and Formal Wear",
+    "enquiryType": "Bulk Orders",
+    "preferredContact": "Email",
+    "quantity": "35 sets",
+    "budgetRange": "Enterprise Budget",
+    "subject": "Staff Corporate Uniforms & Blazers",
+    "message": "We are looking to outfit our senior client relations team with tailored blazers and trousers. We would like to request fabric samples and an official quote.",
+    "status": "in_progress",
+    "staffNotes": "Sent digital lookbook via email. Awaiting team size breakdown.",
+    "createdAt": "2026-10-22T11:23:52.564Z"
+  }
+]

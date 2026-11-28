@@ -1,0 +1,6 @@
+{
+  "name": "Melvin Textiles and Clothing Enterprises",
+  "description": "Official luxury fashion and textiles website for Melvin Textiles and Clothing Enterprises featuring bespoke tailoring, fabric collections, and customer enquiry system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
